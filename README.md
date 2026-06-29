@@ -1,5 +1,14 @@
 # Nav Assistant — OAuth pages
 
-Static pages for Google OAuth consent screen (home + privacy policy).
+Static pages for Google OAuth consent screen.
 
-Published via GitHub Pages.
+## Live URLs
+
+| Page | URL |
+|------|-----|
+| Home | https://mi6abar.github.io/nav-assistant/ |
+| Privacy | https://mi6abar.github.io/nav-assistant/privacy.html |
+
+**Authorized domain** (Google Cloud Branding): `github.io`
+
+Repository: https://github.com/Mi6aBar/nav-assistant
